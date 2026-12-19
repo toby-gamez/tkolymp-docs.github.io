@@ -12,6 +12,10 @@ Static GitHub Pages site hosting the Privacy Policy and Terms of Use for the **T
 | `/privacy/` | Privacy Policy |
 | `/terms/` | Terms of Use |
 
+## Versions
+
+`/version.txt` is a plain-text file with the current version (effective date) of the Privacy Policy and Terms of Use. Update it whenever either document's effective date changes.
+
 ## Languages
 
 All documents are available in 7 languages, selectable via the in-page switcher or the `?lang=` URL parameter:
